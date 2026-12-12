@@ -2,85 +2,92 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Privacy Policy — EasyBPTrack</title>
   <style>
-    body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; max-width: 800px; margin: 0 auto; padding: 24px; color: #1a1a1a; line-height: 1.7; }
-    h1 { color: #047857; border-bottom: 2px solid #047857; padding-bottom: 8px; }
-    h2 { color: #065f46; margin-top: 32px; }
-    .updated { color: #6b7280; font-size: 14px; }
-    .highlight { background: #ecfdf5; border-left: 4px solid #10b981; padding: 12px 16px; border-radius: 0 8px 8px 0; margin: 16px 0; }
+    body { font-family: system-ui, sans-serif; max-width: 800px; margin: 0 auto; padding: 24px; color: #1a1a1a; line-height: 1.65; }
+    h1 { color: #047857; border-bottom: 2px solid #047857; padding-bottom: 8px; line-height: 1.2; }
+    h2, h3 { color: #065f46; }
+    h2 { margin-top: 0; }
+    a { color: #065f46; overflow-wrap: anywhere; }
+    nav { display: flex; flex-wrap: wrap; gap: 8px 20px; margin: 24px 0; }
+    section { padding-top: 24px; margin-bottom: 32px; border-top: 1px solid #d1dbd7; }
+    .updated { color: #4b5563; font-size: 0.875rem; }
+    .highlight { background: #ecfdf5; border-left: 4px solid #10b981; padding: 12px 16px; border-radius: 0 8px 8px 0; }
+    @media (max-width: 450px) { body { padding: 16px; } }
   </style>
 </head>
 <body>
+  <header>
+    <h1>EasyBPTrack Privacy Policy</h1>
+    <p>Personal Blood Pressure Diary</p>
+    <p class="updated">Updated <time datetime="2026-12-12">12 December 2026</time></p>
+    <nav aria-label="Languages">
+      <a href="#en" lang="en">English</a>
+      <a href="#ms" lang="ms">Bahasa Malaysia</a>
+      <a href="#id" lang="id">Bahasa Indonesia</a>
+    </nav>
+  </header>
+  <main>
+    <section id="en" lang="en">
+      <h2>English</h2>
+      <p class="highlight">EasyBPTrack records readings from a separate blood pressure monitor. Your diary is stored on your Android device. Tesseract, the default OCR engine, reads photos on your device.</p>
 
-<h1>Privacy Policy for EasyBPTrack</h1>
-<p class="updated">Last updated: September 3, 2026</p>
+      <h3>Your diary and photos</h3>
+      <p>The app stores your profile, readings, dates, notes, preferences and recovery copies in its app storage. It uses this information to show your diary, averages and trends, and to prepare backups and exports you request. You can enter readings manually or use a camera or gallery photo. Review scanned values before saving. Choosing a gallery photo leaves the original where you stored it.</p>
 
-<div class="highlight">
-  <strong>Short version:</strong> Your blood pressure readings and profile are stored <strong>only on your own device</strong>. We do not operate servers that store your health data. Photos you scan are sent to Google only for the few seconds it takes to read the numbers, and are not kept by EasyBPTrack.
-</div>
+      <h3>Optional Gemini OCR in the closed beta</h3>
+      <p>When enabled for invited adult testers, Gemini OCR requires your explicit consent. Use only the supplied synthetic test images. Keep actual monitor photos, personal details and other sensitive information out of Gemini scans.</p>
+      <p>When you choose Gemini and scan, the selected test image goes through EasyBPTrack’s server in Singapore to Google Gemini for transcription. EasyBPTrack processes the image temporarily and keeps no permanent copy on its server. The service keeps a coded installation identifier, consent status, version and timestamp, and scan usage records to manage access and limits.</p>
+      <p>Google may use free-tier submissions and responses to improve its products, and human reviewers may review them. Google handles those inputs under its <a href="https://ai.google.dev/gemini-api/terms">Gemini API Terms</a> and <a href="https://policies.google.com/privacy">Privacy Policy</a>.</p>
+      <p>You can withdraw Gemini consent in Settings and continue with Tesseract or manual entry. Withdrawal stops new uploads from the app. If you withdraw offline, the server receives the change when the app reconnects. Requests already received by Google are handled under Google’s terms.</p>
 
-<h2>1. Who We Are</h2>
-<p>EasyBPTrack ("the app", "we", "us") is a blood pressure tracking application available on Google Play. Contact us at: <strong>easybptrack@gmail.com</strong></p>
+      <h3>Backups, exports and your choices</h3>
+      <p>JSON backups and CSV or TXT exports may contain readable readings and notes. When you save or share a file, the destination you choose controls that copy. Store it securely. Uninstalling the app normally removes its local app data. Separately saved photos, backups and exports remain wherever you put them.</p>
+      <p>The beta is for invited adults aged 18 and over. The app runs without ads or third-party analytics SDKs. EasyBPTrack does not sell or rent personal data. We may disclose information we hold when required by law.</p>
+      <p>For privacy questions or requests about access, correction, withdrawal or deletion, contact <a href="mailto:easybptrack@gmail.com">easybptrack@gmail.com</a>. Updates to this policy appear here with a new date.</p>
+      <p>EasyBPTrack is intended for personal record keeping. It is not intended for use as a medical device and does not provide medical advice, diagnosis or treatment.</p>
+    </section>
 
-<h2>2. Information We Collect</h2>
+    <section id="ms" lang="ms">
+      <h2>Bahasa Malaysia</h2>
+      <p class="highlight">EasyBPTrack ialah Diari Tekanan Darah Peribadi yang merekod bacaan daripada alat pengukur tekanan darah yang berasingan. Diari anda disimpan pada peranti Android anda. Tesseract, enjin OCR lalai, membaca foto pada peranti anda.</p>
 
-<h3>2.1 Information you enter</h3>
-<ul>
-  <li><strong>Profile information:</strong> your name, age (optional), and gender (optional).</li>
-  <li><strong>Blood pressure readings:</strong> systolic, diastolic, and pulse values, with date and time.</li>
-</ul>
+      <h3>Diari dan foto anda</h3>
+      <p>Aplikasi menyimpan profil, bacaan, tarikh, catatan, keutamaan dan salinan pemulihan dalam storan aplikasi. Maklumat ini digunakan untuk memaparkan diari, purata dan trend, serta menyediakan sandaran dan eksport yang anda minta. Anda boleh memasukkan bacaan secara manual atau menggunakan foto daripada kamera atau galeri. Semak nilai imbasan sebelum menyimpan. Foto asal yang dipilih daripada galeri kekal di tempat simpanannya.</p>
 
-<h3>2.2 Photos you scan (OCR)</h3>
-<p>When you use the camera or photo-upload feature, the image is sent to <strong>Google Gemini API</strong> for text recognition. The image is processed in real time and is:</p>
-<ul>
-  <li>✅ <strong>Not stored</strong> by EasyBPTrack after the reading is captured</li>
-  <li>✅ <strong>Not kept</strong> in your gallery or app storage</li>
-  <li>⚠️ Processed on Google's servers, subject to the <a href="https://policies.google.com/privacy">Google Privacy Policy</a></li>
-</ul>
+      <h3>OCR Gemini pilihan dalam ujian beta tertutup</h3>
+      <p>Apabila OCR Gemini diaktifkan untuk penguji dewasa yang dijemput, anda perlu memberikan persetujuan nyata. Gunakan hanya imej ujian rekaan yang dibekalkan. Elakkan menggunakan foto bacaan sebenar, butiran peribadi atau maklumat sensitif lain dalam imbasan Gemini.</p>
+      <p>Apabila anda memilih Gemini dan mengimbas, imej ujian dihantar melalui pelayan EasyBPTrack di Singapura kepada Google Gemini untuk membaca angka pada imej. EasyBPTrack memproses imej buat sementara waktu tanpa menyimpan salinan kekal pada pelayannya. Perkhidmatan ini menyimpan kod pengenalan pemasangan, status, versi dan tarikh serta masa persetujuan, dan rekod penggunaan imbasan untuk mengurus akses dan had penggunaan.</p>
+      <p>Google boleh menggunakan input dan respons daripada perkhidmatan percuma untuk menambah baik produknya. Penyemak manusia juga boleh menyemak kandungan tersebut. Google mengendalikannya mengikut <a href="https://ai.google.dev/gemini-api/terms">Terma API Gemini</a> dan <a href="https://policies.google.com/privacy">Dasar Privasi Google</a>.</p>
+      <p>Anda boleh menarik balik persetujuan Gemini dalam Tetapan dan terus menggunakan Tesseract atau kemasukan manual. Tindakan ini menghentikan penghantaran imej baharu daripada aplikasi. Jika anda menarik balik persetujuan ketika luar talian, pelayan menerima perubahan apabila aplikasi disambungkan semula. Permintaan yang telah diterima oleh Google dikendalikan mengikut terma Google.</p>
 
-<h2>3. How Your Information Is Stored</h2>
-<p>All your data is stored <strong>locally on your device only</strong>. We do <strong>not</strong>:</p>
-<ul>
-  <li>Operate a cloud database of user readings</li>
-  <li>Require account registration or login</li>
-  <li>Track you across other apps or websites</li>
-</ul>
-<p><strong>Uninstalling the app permanently deletes all your data.</strong> We cannot recover it, as we never had a copy.</p>
+      <h3>Sandaran, eksport dan pilihan anda</h3>
+      <p>Sandaran JSON dan eksport CSV atau TXT boleh mengandungi bacaan dan catatan yang boleh dibaca. Apabila anda menyimpan atau berkongsi fail, destinasi yang anda pilih mengawal salinan tersebut. Simpan fail di tempat yang selamat. Menyahpasang aplikasi biasanya memadamkan data aplikasi pada peranti. Foto, sandaran dan eksport yang disimpan secara berasingan kekal di tempat simpanannya.</p>
+      <p>Ujian beta ini untuk pengguna berumur 18 tahun ke atas yang dijemput. Aplikasi ini berfungsi tanpa iklan atau SDK analitik pihak ketiga. EasyBPTrack tidak menjual atau menyewakan data peribadi. Kami boleh mendedahkan maklumat yang kami simpan jika diwajibkan oleh undang-undang.</p>
+      <p>Untuk pertanyaan privasi atau permintaan akses, pembetulan, penarikan balik persetujuan atau pemadaman, hubungi <a href="mailto:easybptrack@gmail.com">easybptrack@gmail.com</a>. Kemas kini dasar ini akan dipaparkan di halaman ini bersama tarikh baharu.</p>
+      <p>EasyBPTrack bertujuan untuk penyimpanan rekod peribadi. Aplikasi ini tidak bertujuan untuk digunakan sebagai peranti perubatan dan tidak memberikan nasihat perubatan, diagnosis atau rawatan.</p>
+    </section>
 
-<h2>4. How We Share Information</h2>
-<p>We do not sell, rent, or share your personal or health data, except:</p>
-<ul>
-  <li><strong>Google Gemini API</strong> — to process scan photos (Section 2.2).</li>
-  <li><strong>Legal requirements</strong> — if required by law or legal process.</li>
-</ul>
+    <section id="id" lang="id">
+      <h2>Bahasa Indonesia</h2>
+      <p class="highlight">EasyBPTrack adalah Buku Harian Tekanan Darah Pribadi yang mencatat hasil dari alat pengukur tekanan darah terpisah. Buku harian Anda tersimpan di perangkat Android Anda. Tesseract, mesin OCR bawaan, membaca foto di perangkat Anda.</p>
 
-<h2>5. Your Data Rights</h2>
-<ul>
-  <li><strong>Access & export:</strong> export readings to CSV or text anytime from the app.</li>
-  <li><strong>Edit:</strong> edit your profile or correct any reading anytime.</li>
-  <li><strong>Delete:</strong> delete readings in-app, or uninstall to erase everything.</li>
-  <li><strong>Requests:</strong> contact us at <strong>easybptrack@gmail.com</strong>.</li>
-</ul>
+      <h3>Buku harian dan foto Anda</h3>
+      <p>Aplikasi menyimpan profil, hasil pengukuran, tanggal, catatan, preferensi, dan salinan pemulihan dalam penyimpanan aplikasi. Informasi ini digunakan untuk menampilkan buku harian, rata-rata, dan tren, serta menyiapkan cadangan dan ekspor yang Anda minta. Anda dapat memasukkan hasil pengukuran secara manual atau memakai foto dari kamera atau galeri. Periksa hasil pindai sebelum menyimpannya. Foto asli yang dipilih dari galeri tetap berada di lokasi penyimpanannya.</p>
 
-<h2>6. Data Security</h2>
-<p>Data is stored in your device's protected app storage, inaccessible to other apps. OCR photo transfers use encrypted HTTPS connections.</p>
+      <h3>OCR Gemini opsional dalam uji beta tertutup</h3>
+      <p>Saat OCR Gemini diaktifkan untuk penguji dewasa yang diundang, Anda perlu memberikan persetujuan tegas. Gunakan hanya gambar uji rekaan yang disediakan. Hindari menggunakan foto hasil pengukuran asli, informasi pribadi, atau informasi sensitif lain dalam pemindaian Gemini.</p>
+      <p>Saat Anda memilih Gemini dan memindai, gambar uji dikirim melalui server EasyBPTrack di Singapura ke Google Gemini untuk menyalin angka. EasyBPTrack memproses gambar untuk sementara tanpa menyimpan salinan permanen di servernya. Layanan menyimpan kode identifikasi instalasi, status, versi, dan waktu persetujuan, serta catatan pemakaian untuk mengatur akses dan batas pemindaian.</p>
+      <p>Google dapat memakai masukan dan respons dari layanan gratis untuk meningkatkan produknya. Peninjau manusia juga dapat meninjau isinya. Google menangani informasi ini sesuai <a href="https://ai.google.dev/gemini-api/terms">Ketentuan Gemini API</a> dan <a href="https://policies.google.com/privacy">Kebijakan Privasi Google</a>.</p>
+      <p>Anda dapat menarik persetujuan Gemini di Pengaturan dan tetap memakai Tesseract atau entri manual. Tindakan ini menghentikan pengiriman baru dari aplikasi. Jika persetujuan ditarik saat luring, server menerima perubahan setelah aplikasi kembali terhubung. Permintaan yang telah diterima Google ditangani sesuai ketentuan Google.</p>
 
-<h2>7. Advertising & Analytics</h2>
-<p>EasyBPTrack currently <strong>does not display third-party ads</strong> and does not use analytics SDKs. If this changes, this policy will be updated first.</p>
-
-<h2>8. Children's Privacy</h2>
-<p>The app is not directed at children under 13. No account registration exists and no data is transmitted to us.</p>
-
-<h2>9. Health Data Disclaimer</h2>
-<p>The app is <strong>not a medical device</strong> and does not provide medical advice. Always consult a qualified healthcare professional.</p>
-
-<h2>10. Changes to This Policy</h2>
-<p>Updates will be posted at this URL with a revised date. Continued use of the app constitutes acceptance.</p>
-
-<h2>11. Contact Us</h2>
-<p>📧 Email: <strong>easybptrack@gmail.com</strong></p>
-
+      <h3>Cadangan, ekspor, dan pilihan Anda</h3>
+      <p>Cadangan JSON dan ekspor CSV atau TXT dapat memuat hasil pengukuran dan catatan dalam format yang bisa dibaca. Saat Anda menyimpan atau membagikan berkas, tujuan yang Anda pilih mengendalikan salinannya. Simpan berkas di tempat yang aman. Menghapus aplikasi biasanya menghapus data internal aplikasi dari perangkat. Foto, cadangan, dan ekspor yang disimpan terpisah tetap berada di lokasi penyimpanannya.</p>
+      <p>Uji beta ini ditujukan bagi pengguna undangan berusia 18 tahun ke atas. Aplikasi berjalan tanpa iklan atau SDK analitik pihak ketiga. EasyBPTrack tidak menjual atau menyewakan data pribadi. Kami dapat mengungkapkan informasi yang kami simpan jika diwajibkan oleh hukum.</p>
+      <p>Untuk pertanyaan privasi atau permintaan akses, koreksi, penarikan persetujuan, atau penghapusan, hubungi <a href="mailto:easybptrack@gmail.com">easybptrack@gmail.com</a>. Perubahan kebijakan ini akan ditampilkan di halaman ini dengan tanggal terbaru.</p>
+      <p>EasyBPTrack ditujukan untuk pencatatan pribadi. Aplikasi ini tidak dimaksudkan untuk digunakan sebagai alat kesehatan dan tidak memberikan nasihat medis, diagnosis, atau pengobatan.</p>
+    </section>
+  </main>
 </body>
 </html>
